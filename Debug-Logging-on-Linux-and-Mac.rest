@@ -1,0 +1,9 @@
+To view live debug messages on Linux/Mac:
+
+Invoke mpsyt:
+
+    mpsytdebug=1 mpsyt
+
+Then, in a separate terminal window:
+
+    tail -f /tmp/mpsyt.log
