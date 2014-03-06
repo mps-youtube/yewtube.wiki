@@ -1,8 +1,8 @@
 To view live debug messages on Linux/Mac:
 
-Invoke mpsyt:
+Invoke mpsyt with the --debug flag:
 
-    mpsytdebug=1 mpsyt
+    mpsyt --debug
 
 Then, in a separate terminal window:
 
