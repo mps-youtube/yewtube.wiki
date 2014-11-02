@@ -1,4 +1,3 @@
-# Troubleshooting / FAQ
 
 ### Search results not relevant / differ from YouTube
 
