@@ -1,3 +1,5 @@
+# Troubleshooting / FAQ
+
 ### Search results not relevant / differ from YouTube
 
 By default mps-youtube is set to search for videos in the music category. To change this to all categories, enter:
