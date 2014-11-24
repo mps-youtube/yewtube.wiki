@@ -10,12 +10,11 @@ from within mps-youtube.
 
 ### Downloaded audio files won't play in iTunes / other player or can't be tagged
 
-see [Issue 135](https://github.com/np1/mps-youtube/issues/135) for a workaround.
+Install ffmpeg (or avconv), mps-youtube will use it to fix the container data.
 
 ### Not enough search results
 
-Use `set max_results 50` to increase the result size list to 50.
-Also, enter `n` and `p` to view the next/previous page of results
+Enter `n` and `p` to view the next/previous page of results
 
 ### I can stream audio but can't see the video
 
