@@ -10,7 +10,7 @@ from within mps-youtube.
 
 ### Downloaded audio files won't play in iTunes / other player or can't be tagged
 
-Install ffmpeg (or avconv), mps-youtube will use it to fix the container data.
+Install ffmpeg (or avconv), mps-youtube will use it to fix the container data for future downloads.
 
 ### Not enough search results
 
