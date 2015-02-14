@@ -43,5 +43,5 @@ Note that using a custom download command does not support transcoding the downl
 
 If you have defined custom keymappings for mpv or mplayer in an `input.conf` file and wish to use them in mps-youtube, copy (or symlink) the input config file to the mps-youtube config dir. The file must be named mpv-input.conf or mplayer-input.conf
 
-The mps-youtube config dir can be determined by running `mps-youtube --version`
+The mps-youtube config dir can be determined by running `mpsyt --version`
 
