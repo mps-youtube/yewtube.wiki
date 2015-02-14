@@ -1,9 +1,0 @@
-To view live debug messages on Linux/Mac:
-
-Invoke mpsyt with the --debug flag:
-
-    mpsyt --debug
-
-Then, in a separate terminal window:
-
-    tail -f /tmp/mpsyt.log
