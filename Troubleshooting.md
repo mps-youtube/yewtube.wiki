@@ -23,3 +23,25 @@ By default mps-youtube is set to play audio only. To view video output, enter:
 `set show_video true`
 
 from within mps-youtube.
+
+### Can I use an external application for downloads?
+
+Yes, use `set download_command` to specify a custom command to use for downloading. mps-youtube will make the following substitutions:
+
+%u will be replaced with the remote media content url
+%d will be replaced with the download directory (as set by DDIR in mpsyt config)
+%f will be replaced with the filename of the item being downloaded
+%F will be replaced with the full file path (%d/%f)
+
+for example, to download using [aria2c](http://aria2.sourceforge.net):
+
+`set download_command aria2c --dir=%d --out=%f %u`
+
+Note that using a custom download command does not support transcoding the downloaded file to another format using mps-youtube.
+
+### Custom mplayer or mpv keyboard shortcuts are ignored
+
+If you have defined custom keymappings for mpv or mplayer in an `input.conf` file and wish to use them in mps-youtube, copy (or symlink) the input config file to the mps-youtube config dir. The file must be named mpv-input.conf or mplayer-input.conf
+
+The mps-youtube config dir can be determined by running `mps-youtube --version`
+
