@@ -1,5 +1,9 @@
 # Troubleshooting / FAQ
 
+### I see https://youtube.com/devicesupport results, what's going on?
+
+YouTube has essentially removed version 2 of their YouTube data API. There is a [work in progress PR](https://github.com/np1/mps-youtube/pull/256) to add support for the new API which may be of interest.
+
 ### Search results not relevant or differ from YouTube website
 
 By default mps-youtube is set to search for videos in the music category. To change this to all categories, enter:
