@@ -2,7 +2,9 @@
 
 ### I see https://youtube.com/devicesupport results, what's going on?
 
-YouTube has essentially removed version 2 of their YouTube data API. There is a [work in progress PR](https://github.com/np1/mps-youtube/pull/256) to add support for the new API which may be of interest.
+~~YouTube has essentially removed version 2 of their YouTube data API. There is a [work in progress PR](https://github.com/np1/mps-youtube/pull/256) to add support for the new API which may be of interest.~~
+
+The codebase has now been updated to use v3 of the data API. Please ensure you're on the latest version of mps-youtube.
 
 ### Search results not relevant or differ from YouTube website
 
