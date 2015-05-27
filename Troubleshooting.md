@@ -44,3 +44,9 @@ If you have defined custom keymappings for mpv or mplayer in an `input.conf` fil
 
 The mps-youtube config dir can be determined by running `mpsyt --version`
 
+
+### Search ordering settings don't seem to apply to channel listings
+
+Currently there's a separate setting (`user_order`) that can be used to specify the desired search order for user results (separate to general searches). Ensure this is set appropriately.
+
+Future releases will have the `user_order` automatically inherit from the `order` setting.
