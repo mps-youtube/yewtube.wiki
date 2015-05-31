@@ -50,3 +50,14 @@ The mps-youtube config dir can be determined by running `mpsyt --version`
 Currently there's a separate setting (`user_order`) that can be used to specify the desired search order for user results (separate to general searches). Ensure this is set appropriately.
 
 Future releases will have the `user_order` automatically inherit from the `order` setting.
+
+
+### How to install the development version? ###
+
+**WARNING**: 
+This is development version which is changed continuously. If you have some problems, try regular upgrade with `sudo pip install mps-youtube --upgrade`. If that's not working for you, then try installing development version.
+
+`sudo pip3  install --upgrade https://github.com/np1/pafy/archive/develop.zip https://github.com/np1/mps-youtube/archive/develop.zip`
+
+**NOTE**:
+If you want to rollback to the stable release, just uninstall with `sudo pip uninstall mps-youtube` and then install again with `sudo pip install mps-youtube`.
