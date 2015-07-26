@@ -2,8 +2,6 @@
 
 ### I see https://youtube.com/devicesupport results, what's going on?
 
-~~YouTube has essentially removed version 2 of their YouTube data API. There is a [work in progress PR](https://github.com/np1/mps-youtube/pull/256) to add support for the new API which may be of interest.~~
-
 The codebase has now been updated to use v3 of the data API. Please ensure you're on the latest version of mps-youtube.
 
 ### Search results not relevant or differ from YouTube website
@@ -57,7 +55,7 @@ Future releases will have the `user_order` automatically inherit from the `order
 **WARNING**: 
 This is development version which is changed continuously. If you have some problems, try regular upgrade with `sudo pip install mps-youtube --upgrade`. If that's not working for you, then try installing development version.
 
-`sudo pip3  install --upgrade https://github.com/np1/pafy/archive/develop.zip https://github.com/np1/mps-youtube/archive/develop.zip`
+`sudo pip3  install --upgrade https://github.com/mps-youtube/pafy/archive/develop.zip https://github.com/mps-youtube/mps-youtube/archive/develop.zip`
 
 **NOTE**:
 If you want to rollback to the stable release, just uninstall with `sudo pip uninstall mps-youtube` and then install again with `sudo pip install mps-youtube`.
