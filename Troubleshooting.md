@@ -59,3 +59,18 @@ This is development version which is changed continuously. If you have some prob
 
 **NOTE**:
 If you want to rollback to the stable release, just uninstall with `sudo pip uninstall mps-youtube` and then install again with `sudo pip install mps-youtube`.
+
+### Encoding errors while downloading videos with non-ASCII characters in title
+
+If you try to download a video that has non-ASCII characters in its title and you get an error like the following:
+
+`Problem playing last item: 'ascii' codec can't encode character...`
+
+for some reason, Python is detecting your terminal as not capable of supporting UTF-8.
+As a workaround, run
+
+`export PYTHONIOENCODING='UTF-8'`
+
+before running mpsyt.
+
+
