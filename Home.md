@@ -1,1 +1,1 @@
-[Troubleshooting / FAQ](https://github.com/np1/mps-youtube/wiki/Troubleshooting)
+[Troubleshooting / FAQ](https://github.com/mps-youtube/mps-youtube/wiki/Troubleshooting)
