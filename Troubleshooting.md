@@ -82,3 +82,8 @@ then set it in mps-youtube via
 
 `set api_key <key value>`
 
+and restart app.
+
+If you can not even open the application, first delete cache with command:
+`rm ~/.config/mps-youtube/cache_py_*` 
+
