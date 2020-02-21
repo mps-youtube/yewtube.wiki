@@ -76,7 +76,7 @@ before running mpsyt.
 ### Youtube Error 403: The request cannot be completed because you have exceeded your quota.
 mps-youtube shares a single youtube api_key for everbody, but as the user base grow larger, we may exceed the quota for a single api_key, if this happens, you can set your own api_key from the guide below (follow till step 3)
 
-https://elfsight.com/help/how-to-get-youtube-api-key/
+https://www.slickremix.com/docs/get-api-key-for-youtube/
 
 then set it in mps-youtube via
 
