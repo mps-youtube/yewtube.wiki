@@ -73,16 +73,22 @@ As a workaround, run
 
 before running mpsyt.
 
+### Error fetching data. Possible network issue.
+Youtube Error 403: Access Not Configured. YouTube Data API has not been used in project 422897895433 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtube.googleapis.com/overview?project=422897895433 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+
+
 ### Youtube Error 403: The request cannot be completed because you have exceeded your quota.
 mps-youtube shares a single youtube api_key for everbody, but as the user base grow larger, we may exceed the quota for a single api_key, if this happens, you can set your own api_key from the guide below (follow till step 3)
 
 https://www.slickremix.com/docs/get-api-key-for-youtube/
 
 then set it in mps-youtube via
-
-`set api_key <key value>`
-
-and restart app.
+```shell 
+mps-youtube
+> set api_key <key value>
+> q # quit app
+```
+Be sure to quit /restart app for changes to work!
 
 If you can not even open the application, first delete cache with command:
 `rm ~/.config/mps-youtube/cache_py_*` 
